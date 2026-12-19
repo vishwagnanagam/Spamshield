@@ -1,0 +1,7 @@
+streamlit>=1.40
+requests>=2.31
+python-dotenv>=1.0
+Pillow>=10.0
+pytesseract>=0.3.10
+# Optional alternative OCR (large download, set OCR_ENGINE=easyocr):
+# easyocr

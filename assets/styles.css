@@ -1,0 +1,15 @@
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&display=swap');
+html, body, [class*="css"] { font-family: 'Sora', 'Segoe UI', sans-serif; }
+h1, h2, h3 { color: #fff; }
+section[data-testid="stSidebar"] { background: #071022; border-right: 1px solid #16345c; }
+.hero { background: linear-gradient(135deg, #10305a, #0a1628 70%); border: 1px solid #1d4f8f; border-radius: 22px; padding: 2.2rem; margin-bottom: 1.2rem; }
+.hero h1 { font-size: 2.4rem; margin: 0 0 .4rem; } .hero p { color: #b8cdea; font-size: 1.1rem; margin: 0; }
+.card { background: #10223d; border: 1px solid #1b3b66; border-radius: 16px; padding: 1.1rem 1.2rem; height: 100%; }
+.card h4 { color: #22d3ee; margin: 0 0 .4rem; } .card p { color: #cfe0f7; margin: 0; line-height: 1.5; }
+.risk { display: flex; gap: 1.2rem; align-items: center; border: 2px solid; border-radius: 18px; padding: 1rem 1.4rem; background: #10223d; margin: .5rem 0; }
+.score { font-size: 3.2rem; font-weight: 700; }
+.stButton > button, .stFormSubmitButton > button { border-radius: 12px; font-weight: 600; padding: .6rem 1.2rem; transition: transform .1s; }
+.stButton > button:hover { transform: translateY(-1px); border-color: #22d3ee; }
+.stButton > button:focus-visible { outline: 3px solid #22d3ee; }
+div[data-testid="stMetric"] { background: #10223d; border: 1px solid #1b3b66; border-radius: 14px; padding: .8rem 1rem; }
+@media (max-width: 700px) { .hero h1 { font-size: 1.7rem; } .score { font-size: 2.4rem; } }
